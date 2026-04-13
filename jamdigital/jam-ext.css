@@ -1,0 +1,33 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: #0b0f1a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    text-align: center;
+}
+
+.card {
+    background: #1c2541;
+    padding: 30px 50px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px #00ffff;
+}
+
+#tanggal {
+    color: white;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+#jam {
+    color: #00ffff;
+    font-size: 60px;
+    font-weight: bold;
+    text-shadow: 0 0 10px #00ffff;
+}
